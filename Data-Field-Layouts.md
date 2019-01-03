@@ -6,7 +6,7 @@ All other watches get something similar to 6 field A.
 
 
 # 6 Field A (default)
-![6 Field A](../raw/master/misc/layouts/6a.png "6 Field A (default)")
+![6 Field A](raw/master/misc/layouts/6a.png "6 Field A (default)")
 
 # 6 Field B
 ![](../raw/master/misc/layouts/6b.png)
