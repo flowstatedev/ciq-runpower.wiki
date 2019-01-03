@@ -10,3 +10,9 @@
 (No tier) | 230, 235, 630, Vivoactive
 
 Unless otherwise noted, devices on higher tiers also support all features from lower tiers. e.g. Fenix 5+ supports everything.
+
+***
+
+[b]Non-multisport watches[/b]: 230, 235, 630, 645 (M), Vivoactive, VA3/3M/HR, Approach S60
+
+[b]Multisport watches[/b]: Everything else
