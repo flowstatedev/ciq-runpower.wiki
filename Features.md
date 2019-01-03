@@ -1,5 +1,5 @@
 * 6 fields with any metric you want, literally (T5)
-  * (T2) Multiple layouts (round watches): https://postimg.cc/gallery/2imt4jk4o/
+  * (T2) [Multiple layouts](Data-Field-Layouts)
 * Power Zones: 5 to 10 (T2)
 * (T2) Power Alerts
   * Structured workout alerts (except for 735XT/VAHR/Approach S60)
