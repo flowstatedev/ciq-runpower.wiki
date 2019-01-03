@@ -8,8 +8,8 @@ Same as Garmin Connect:
 * Red: < 153
 
 
-## Power and HR
-### 5 Zones (Power and HR)  
+## HR
+### 5 Zones
 This matches Garmin's HR gauge except for zone 0. (For some reason, Garmin uses grey for both zone 0 and zone 1.)
 * Zone 0: No color
 * Zone 1: Grey
@@ -18,7 +18,13 @@ This matches Garmin's HR gauge except for zone 0. (For some reason, Garmin uses 
 * Zone 4: Orange
 * Zone 5+: Red
 
-### 6 Zones (Power):  
+## Power
+If you have a (T4) watch, you can set your own custom power zone colors in the [settings](2.-Settings).
+
+### 5 Zones
+Same as HR.
+
+### 6 Zones
 This matches Garmin's Bike Power gauge.
 * Zone 0: Grey
 * Zone 1: Purple
@@ -28,7 +34,7 @@ This matches Garmin's Bike Power gauge.
 * Zone 5: Orange
 * Zone 6+: Red
 
-### 7 Zones (Power)  
+### 7 Zones
 A slight modification of the 6 zone scheme.
 * Zone 0: No color
 * Zone 1: Grey
