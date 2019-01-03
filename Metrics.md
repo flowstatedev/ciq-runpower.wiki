@@ -15,7 +15,7 @@ Power, Power Zone, Efficiency Index, Power/HR, Running Effectiveness
 
 e.g. Available power metrics:  
 Power, Avg Power, Min Power, Max Power, 3s/10s/30s Power (T3)  
-For the current and last lap: Power, Avg Power, Min Power, Max Power
+For the current and last lap: (Avg) Power, Min Power, Max Power
 
 ## Derived Metrics
 Metric | Formula
