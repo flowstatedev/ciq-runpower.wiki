@@ -41,7 +41,6 @@ Same as Garmin Connect:
 Zone 7+: Red
 
 * More than 7 zones: 
-
 Run Power assumes you are using the 10 zone Palladino system. It uses the following table to convert your zone out of 10 into a zone out of 7, and uses the colours for 7 zones.
   * 0 => 0
   * 1 => 1a
