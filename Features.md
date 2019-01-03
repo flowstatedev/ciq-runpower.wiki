@@ -1,6 +1,6 @@
 * 6 fields with 100s of metrics 
   * <sup>(T2)</sup> [Multiple layouts](Data-Field-Layouts)
-* Power Zones: 5 to 10<sup>(T2)</sup>
+* Power Zones: 5 to 10<sup> (T2)</sup>
 * <sup>(T2)</sup> Power Alerts
   * Structured workout alerts (except for 735XT/VAHR/Approach S60)
   * Lap alerts
