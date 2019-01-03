@@ -1,3 +1,5 @@
+## Available Metrics
+
 Run Power supports metrics selected by any meaningful combo of the following:
 
 * Overall (current/total), Lap, Last Lap
@@ -12,3 +14,13 @@ Run Power supports metrics selected by any meaningful combo of the following:
 e.g. Available power metrics:
 Power, Avg Power, Min Power, Max Power, 3s/10s/30s Power (T3) , and NP (T3)
 Also, Avg, Min, Max and NP (T3) are available for the current/last lap.
+
+## Derived Power Metrics
+Metric | Formula
+--- | ---
+Efficiency Factor |	Speed in m/min / HR
+Efficiency Index |	Speed in m/min / Power
+Running Effectiveness	|Speed in m/s / (Power / Weight in kg)
+Normalized Power |	Average(30s_Power ^ 4) ^ 0.25
+%FTP |	Power / FTP
+Intensity Factor	 | Normalized Power / FTP
