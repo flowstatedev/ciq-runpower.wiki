@@ -14,7 +14,7 @@ Power, Power Zone, Efficiency Index, Power/HR, Running Effectiveness
   * <sup>(T5)</sup> Custom Metric A, Custom Metric B
 
 e.g. Available power metrics:  
-Power, Avg Power, Min Power, Max Power, 3s/10s/30s Power <sup>(T3)</sup>
+Power, Avg Power, Min Power, Max Power, 3s/10s/30s Power <sup>(T3)</sup>  
 Lap / Last Lap: (Avg) Power, Min Power, Max Power
 
 ## Derived Metric Formulas
