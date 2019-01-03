@@ -21,6 +21,6 @@ Metric | Formula
 Efficiency Factor |	Speed in m/min / HR
 Efficiency Index |	Speed in m/min / Power
 Running Effectiveness	|Speed in m/s / (Power / Weight in kg)
-Normalized Power |	Average(30s_Power ^ 4) ^ 0.25
+Normalized Power |	Average(30s_Power<sup>4</sup>)<sup>0.25</sup>
 %FTP |	Power / FTP
 Intensity Factor	 | Normalized Power / FTP
