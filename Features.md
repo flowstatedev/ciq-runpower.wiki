@@ -7,10 +7,10 @@
   * Custom alerts (high/low)
   * Zone alerts
   * (T4) Customize alert frequency / limit
-  * (T4) Color-coded HR, Power and Cadence fields (optional)
+* (T4) Color-coded HR, Power and Cadence fields (optional)
   * (T4) Custom Power Zone Colors
-  * (T4) Custom Zone Names (e.g. 1a, 1b, 1c,...)
-  * (T4) Records power to activity FIT file, so can look at your stats later. Records graph, lap avg/max and activity avg/max
+* (T4) Custom Zone Names (e.g. 1a, 1b, 1c,...)
+* (T4) Records power to activity FIT file, so can look at your stats later. Records graph, lap avg/max and activity avg/max
 * Filters crazy high power values (like 2000) to get around Garmin bug which messes up your stats
 * Literally 100s of metrics
   * Easily choose metrics by selecting from 3 short lists. e.g. "Lap", "Maximum", "Power"
