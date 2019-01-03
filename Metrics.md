@@ -5,8 +5,9 @@ Run Power supports 100s of metrics selected by any meaningful combo of the follo
 * Overall (current/total), Lap, Last Lap
 * Average, Minimum, Maximum, 3/10/30s avg (T3), or none of the above
 * The following base metrics:
-  * Time, Distance, Pace, Speed, Cadence, HR,  
-Power, Power Zone, Efficiency Factor, Efficiency Index, Power/HR, Running Effectiveness
+  * Time, Distance, Pace, Speed, Cadence,  
+HR, Efficiency Factor,  
+Power, Power Zone, Efficiency Index, Power/HR, Running Effectiveness
   * (T1) Calories, Elevation, Ascent, Descent
   * (T2) HR Zone, HR %Max, HRR%, %FTP
   * (T3) Normalized Power, NP Zone, Intensity Factor
