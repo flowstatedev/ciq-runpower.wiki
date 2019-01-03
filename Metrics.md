@@ -12,8 +12,8 @@ Run Power supports 100s of metrics selected by any meaningful combo of the follo
   * (T5) Custom Metric A, Custom Metric B
 
 e.g. Available power metrics:  
-Power, Avg Power, Min Power, Max Power, 3s/10s/30s Power (T3), and NP (T3)  
-For the current and last lap: Avg, Min, Max and NP (T3) are available.
+Power, Avg Power, Min Power, Max Power, 3s/10s/30s Power (T3), and (Min/Max/Current) NP (T3)  
+For the current and last lap: Avg, Min, Max and (Min/Max/Current) NP (T3) are available
 
 ## Derived Metrics
 Metric | Formula
