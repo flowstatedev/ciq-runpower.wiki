@@ -1,16 +1,16 @@
 * 6 fields with 100s of metrics 
   * <sup>(T2)</sup> [Multiple layouts](Data-Field-Layouts)
 * Power Zones: 5 to 10<sup>(T2)</sup>
-* <sup>(T2)</sup>Power Alerts
+* <sup>(T2)</sup> Power Alerts
   * Structured workout alerts (except for 735XT/VAHR/Approach S60)
   * Lap alerts
   * Custom alerts (high/low)
   * Zone alerts
-  * <sup>(T4)</sup>Customize alert frequency / limit
-* <sup>(T4)</sup>Color-coded HR, Power and Cadence fields (optional)
+  * <sup>(T4)</sup> Customize alert frequency / limit
+* <sup>(T4)</sup> Color-coded HR, Power and Cadence fields (optional)
   * Custom Power Zone Colors
-* <sup>(T4)</sup>Custom Zone Names (e.g. 1a, 1b, 1c,...)
-* <sup>(T4)</sup>Records power to activity FIT file, so can look at your stats later. Records graph, lap avg/max and activity avg/max
+* <sup>(T4)</sup> Custom Zone Names (e.g. 1a, 1b, 1c,...)
+* <sup>(T4)</sup> Records power to activity FIT file, so can look at your stats later. Records graph, lap avg/max and activity avg/max
 * Filters crazy high power values (like 2000) to get around Garmin bug which messes up your stats
 * Literally 100s of metrics
   * Easily choose metrics by selecting from 3 short lists. e.g. "Lap", "Maximum", "Power"
