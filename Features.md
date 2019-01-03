@@ -14,4 +14,4 @@
 * Filters crazy high power values (like 2000) to get around Garmin bug which messes up your stats
 * Literally 100s of metrics
   * Easily choose metrics by selecting from 3 short lists. e.g. "Lap", "Maximum", "Power"
-  * (T5) Don't see the metric you want? Define your own with a simple formula like "avg(power) * timer" (work) or "power / (userweight_raw / 1000)" (Power / weight in kg). Refer to instructions for "AppBuilder 5+": https://ciq-appbuilder.blogspot.com/p/examples.html
+  * (T5) Don't see the metric you want? Define your own with a simple formula like ``avg(power) * timer`` (work). Refer to instructions for "AppBuilder 5+": https://ciq-appbuilder.blogspot.com/p/examples.html
