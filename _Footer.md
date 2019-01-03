@@ -13,6 +13,5 @@ Unless otherwise noted, devices on higher tiers also support all features from l
 
 ***
 
-**Non-multisport watches**: 230, 235, 630, 645 (M), Vivoactive, VA3/3M/HR, Approach S60
-
+**Non-multisport watches**: 230, 235, 630, 645 (M), Vivoactive, VA3/3M/HR, Approach S60  
 **Multisport watches**: Everything else
