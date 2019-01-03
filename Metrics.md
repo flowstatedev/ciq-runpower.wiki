@@ -18,6 +18,9 @@ Power, Avg Power, Min Power, Max Power, 3s/10s/30s Power (T3)
 Lap / Last Lap: (Avg) Power, Min Power, Max Power
 
 ## Derived Metric Formulas
+
+In case you forget what "Efficiency Index" means.... (Because I sure don't have it memorized.)
+
 Metric | Formula
 --- | ---
 Efficiency Factor |	Speed in m/min / HR
