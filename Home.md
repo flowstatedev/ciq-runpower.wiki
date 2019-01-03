@@ -1,3 +1,5 @@
+![](https://services.garmin.com/appsLibraryBusinessServices_v0/rest/apps/a054f515-576a-4a28-b8e5-87987ba737e1/icon/0d44631e-19df-4c85-87d3-193df0271ab8 "")
+
 Run Power is a data field for Garmin Connect IQ watches that allows you to view power stats in run mode.
 
 If you don't have it yet, [go get it](https://apps.garmin.com/en-US/apps/a054f515-576a-4a28-b8e5-87987ba737e1).
