@@ -15,7 +15,7 @@ e.g. Available power metrics:
 Power, Avg Power, Min Power, Max Power, 3s/10s/30s Power (T3) , and NP (T3)
 Also, Avg, Min, Max and NP (T3) are available for the current/last lap.
 
-## Derived Power Metrics
+## Derived Metrics
 Metric | Formula
 --- | ---
 Efficiency Factor |	Speed in m/min / HR
