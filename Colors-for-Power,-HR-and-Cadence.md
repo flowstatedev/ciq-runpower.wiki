@@ -9,13 +9,15 @@ Same as Garmin Connect:
 
 
 # HR and Power
-*  5 Zones (This matches Garmin's HR gauge except for zone 0)
+*  5 Zones:
+(This matches Garmin's HR gauge except for zone 0)
   * Zone 0: No color
   * Zone 1: Grey
   * Zone 2: Blue
   * Zone 3: Green
   * Zone 4: Orange
   * Zone 5+: Red
+
 
 * 6 Zones (Power):
 (This matches Garmin's Bike Power gauge)
