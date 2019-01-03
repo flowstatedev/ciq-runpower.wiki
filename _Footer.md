@@ -3,7 +3,7 @@
  Tier | Devices 
  ---- | ------- 
 (T5) |     Fenix 5X / 5+ (all), D2 Charlie/Delta, Descent MK1
-(T4)  |    645M
+(T4)  |    645 Music
 (T3)   |   735XT, 935, Fenix 5 / 5S
 (T2)    |  645, Vivoactive 3 / 3M / HR, Approach S60
 (T1)    |  Fenix 3, 920XT, D2 Bravo
