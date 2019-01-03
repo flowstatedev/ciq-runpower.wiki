@@ -8,7 +8,7 @@ Same as Garmin Connect:
 * Red: < 153
 
 
-# Power and HR
+## Power and HR
 * 5 Zones (Power and HR)
 This matches Garmin's HR gauge except for zone 0.
   * Zone 0: No color
