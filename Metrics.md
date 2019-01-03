@@ -1,6 +1,6 @@
 ## Available Metrics
 
-Run Power supports metrics selected by any meaningful combo of the following:
+Run Power supports 100s of metrics selected by any meaningful combo of the following:
 
 * Overall (current/total), Lap, Last Lap
 * Average, Minimum, Maximum, 3/10/30s avg (T3), or none of the above
