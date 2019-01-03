@@ -5,4 +5,5 @@ If you don't have it yet, [go get it](https://apps.garmin.com/en-US/apps/a054f51
 Otherwise, let's [get started](1.-Getting-Started).
 
 Comments, questions or complaints?
-Use the [Garmin forum thread](http://forums.garmin.com/forum/developers/connect-iq/connect-iq-showcase/1435191-run-power-data-field) or [email me](mailto:flowstatedev@gmail.com).
+Please use the <a href="http://forums.garmin.com/forum/developers/connect-iq/connect-iq-showcase/1435191-run-power-data-field" target="_blank">Garmin forum thread</a>
+
