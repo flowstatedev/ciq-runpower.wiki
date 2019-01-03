@@ -9,19 +9,19 @@ All other watches get something similar to 6 field A.
 ![6 Field A](../raw/master/misc/layouts/6a.png "6 Field A (default)")
 
 # 6 Field B
-![](../../raw/master/misc/layouts/6b.png)
+![](../raw/master/misc/layouts/6b.png)
 
 # 6 Field C 
-![](../../raw/master/misc/layouts/6c.png)
+![](../raw/master/misc/layouts/6c.png)
 
 # 2 Field
-![](../../raw/master/misc/layouts/2.png)
+![](../raw/master/misc/layouts/2.png)
 
 # 4 Field A
-![](../../raw/master/misc/layouts/4a.png)
+![](../raw/master/misc/layouts/4a.png)
 
 # 4 Field B
-![](../../raw/master/misc/layouts/4b.png)
+![](../raw/master/misc/layouts/4b.png)
 
 # 5 Field
-![](../../raw/master/misc/layouts/5.png)
+![](../raw/master/misc/layouts/5.png)
