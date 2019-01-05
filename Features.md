@@ -7,11 +7,11 @@
   * Custom alerts (high/low)
   * Zone alerts
   * <sup>(T4)</sup> Customize alert frequency / limit
-* <sup>(T3)</sup> Color-coded HR, Power fields 
+* <sup>(T2)</sup> Color-coded HR, Power fields 
   * Optional for T4 watches 
   * T3 watches support Power coloring for 5 zones only
-* <sup>(T3)</sup> Color-coded Cadence fields (optional)
   * (T4) Custom Power Zone Colors
+* <sup>(T4)</sup> Color-coded Cadence fields (optional)
 * <sup>(T4)</sup> Custom Zone Names (e.g. 1a, 1b, 1c,...)
 * <sup>(T4)</sup> Records power to activity FIT file, so can look at your stats later. Records graph, lap avg/max and activity avg/max
 * Filters crazy high power values (like 2000) to get around Garmin bug which messes up your stats
