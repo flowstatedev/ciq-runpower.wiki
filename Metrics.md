@@ -11,7 +11,7 @@ Power, Power Zone, Efficiency Index, Power/HR, Running Effectiveness
   * <sup>(T1)</sup> Calories, Elevation, Ascent, Descent
   * <sup>(T2)</sup> HR Zone, %FTP
   * <sup>(T3)</sup> Normalized Power, NP Zone, Intensity Factor
-  * <sup>(T4)</sup> HR %Max, HRR%,
+  * <sup>(T4)</sup> HR %Max, HRR%
   * <sup>(T5)</sup> Custom Metric A, Custom Metric B
 
 e.g. Available power metrics:  
