@@ -21,6 +21,8 @@ This matches Garmin's HR gauge except for zone 0. (For some reason, Garmin uses 
 ## Power
 If you have a (T4) watch, you can set your own custom power zone colors in the [settings](2.-Settings).
 
+Note: T2 and T3 watches only support color for 5 zones of power.
+
 ### 5 Zones
 Same as HR.
 
