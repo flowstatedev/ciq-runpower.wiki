@@ -4,3 +4,4 @@
 * Set Power Alert as %FTP
 * Mute Power Alerts during activity  
 (My thought is to use a hotkey such as press UP/DOWN quickly.)
+* Add clone of Run Power to app store
