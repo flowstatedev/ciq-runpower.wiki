@@ -1,6 +1,6 @@
 * <sup>(T4)</sup> Note on custom zone names: if your zone has a letter in it (like "1b"), the text will be smaller, because non-numerical fonts are smaller on Garmin watches.
 
-###Custom Metrics
+### Custom Metrics
 * <sup>(T5)</sup> The Power / Weight (example) formula in the settings has been corrected to:  
 ``power / (userweight_raw / 1000)``  
 This ensures that your weight in kg (not lbs) will be used, even if your device settings use lbs for weight.
