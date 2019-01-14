@@ -1,4 +1,5 @@
-* <sup>(T4)</sup> Note on custom zone names: if your zone has a letter in it (like "1b"), the text will be smaller, because non-numerical fonts are smaller on Garmin watches.
+### Custom Zone Names
+* <sup>(T4)</sup> If your zone has a letter in it (like "1b"), the text will be smaller, because non-numerical fonts are smaller on Garmin watches.
 
 ### Custom Metrics
 * <sup>(T5)</sup> The Power / Weight (example) formula in the settings has been corrected to:  
