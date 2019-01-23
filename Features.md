@@ -6,9 +6,8 @@
   * Lap alerts
   * Custom alerts (high/low)
   * Zone alerts
-  * <sup>(T4)</sup> Customize alert frequency / limit
-* <sup>(T2)</sup> Color-coded HR, Power fields 
-  * Optional for T4 watches 
+  * Customize alert frequency / limit
+* <sup>(T2)</sup> Color-coded HR, Power fields (optional)
   * T2, T3 watches support Power coloring for 5 zones only
 * <sup>(T4)</sup> Custom Power Zone Colors
 * <sup>(T4)</sup> Color-coded Cadence fields (optional)
