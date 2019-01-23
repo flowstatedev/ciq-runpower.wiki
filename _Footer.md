@@ -12,4 +12,4 @@ T0  | 230, 235, 630, Vivoactive |No
 Unless otherwise noted, higher tier devices support all lower tier features. e.g. Fenix 5 Plus supports everything.
 ***
 * Non-multisport watches: you need to enter the ANT+ ID of your power meter in the Run Power settings, so Run Power can connect directly
-* Multisport watches: you can connect to your power meter "natively" (using the watch settings)
+* Multisport watches: your watch can connect to your power meter "natively" (using the watch settings)
