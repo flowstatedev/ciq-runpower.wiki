@@ -26,7 +26,7 @@ e.g. Available power metrics:
 
 In case you forget what "Efficiency Index" means.... (Because I sure don't have it memorized.)
 
-Metric | Formula
+Metric | Explanation
 --- | ---
 Efficiency Factor |	Speed in m/min / HR
 Efficiency Index |	Speed in m/min / Power
