@@ -19,7 +19,8 @@ Refer to instructions for "AppBuilder 5+": https://ciq-appbuilder.blogspot.com/p
 
 e.g. Available power metrics:  
 Power, Avg Power, Min Power, Max Power, 3s/10s/30s Power <sup>(T3)</sup>  
-Lap / Last Lap: (Avg) Power, Min Power, Max Power
+Lap Power, Lap Min Power, Lap Max Power
+Last Lap Power, Last Lap Min Power, Last Lap Max Power
 
 ## Derived Metric Formulas
 
