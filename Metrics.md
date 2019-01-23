@@ -22,7 +22,7 @@ e.g. Available power metrics:
 * Lap Power, Lap Min Power, Lap Max Power
 * Last Lap Power, Last Lap Min Power, Last Lap Max Power
 
-## Derived Metric Formulas
+## Derived Metrics
 
 In case you forget what "Efficiency Index" means.... (Because I sure don't have it memorized.)
 
