@@ -15,6 +15,8 @@ Power, Power Zone, Efficiency Index, Power/HR, Running Effectiveness
   * <sup>(T5)</sup> Custom Metric A, Custom Metric B
     * Don't see the metric you want? Define your own custom metric with a simple formula like ``avg(power) * timer / 1000`` (work).  
 Refer to instructions for "AppBuilder 5+": https://ciq-appbuilder.blogspot.com/p/examples.html
+
+
 e.g. Available power metrics:  
 Power, Avg Power, Min Power, Max Power, 3s/10s/30s Power <sup>(T3)</sup>  
 Lap / Last Lap: (Avg) Power, Min Power, Max Power
