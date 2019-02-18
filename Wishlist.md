@@ -2,7 +2,8 @@
 * Add multiple layouts for 735XT (e.g. 2 fields)
 * Improve appearance
   * Rethink header/footer
-     * Maybe have an option to change the colour scheme
+     * Maybe have an option to change the colour scheme. (e.g. Always black, or transparent)
+     * Increase header/footer height where possible
   * Look at better spacing, at least for layouts with less than 5/6 fields
   * Thicker lines
   * Rounded corners?
