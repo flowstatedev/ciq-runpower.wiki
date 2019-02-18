@@ -1,7 +1,7 @@
 ### Requested Features
 * Add multiple layouts for 735XT (e.g. 2 fields)
 * Improve appearance
-* Display time with larger font.
+* Display time with larger font in narrow fields.
 This would probably require using superscripts for hours (and maybe even seconds). e.g. Instead of "1:20:34", <sup>1</sup>20:34 or even <sup>1</sup>20<sup>34</sup>
 * Option to keep backlight on permanently
 * Show current power zone range, either in alert or as data field.  
