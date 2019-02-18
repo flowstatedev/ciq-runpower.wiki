@@ -1,4 +1,6 @@
 ### Requested Features
+* Add multiple layouts for 735XT (e.g. 2 fields)
+* Improve appearance
 * Option to keep backlight on permanently
 * Show current power zone range, either in alert or as data field.  
 (My preference is in the alert)
