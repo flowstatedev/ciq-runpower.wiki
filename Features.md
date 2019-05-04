@@ -1,5 +1,6 @@
 * 6 fields with 100s of [metrics](Metrics), including lots of power-specific metrics
   * Easily choose metrics by selecting from 3 short lists. e.g. "Lap", "Maximum", "Power"
+  * <sup>(T5)</sup> Custom metrics based on the math formula of your choice (e.g. `cadence / 2`)
   * <sup>(T2)</sup> [Multiple data field layouts](Data-Field-Layouts)
 * Power Zones: 5 to 10<sup> (T2)</sup>
 * <sup>(T2)</sup> Power Alerts
