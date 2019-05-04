@@ -4,8 +4,8 @@
  ---- | ------- | -------
 T5 |     945, Fenix 5X / 5 Plus / 5S Plus / 5X Plus, MARQ, D2 Charlie/Delta, Descent MK1 | Yes
 T4  |    245 Music, 645 Music | No 
-T3   |   245, 735XT, 935, Fenix 5 / 5S | Yes
-T2    |  645, Vivoactive 3 / 3M / HR, Approach S60 | No
+T3   |   735XT, 935, Fenix 5 / 5S | Yes
+T2    |  245, 645, Vivoactive 3 / 3M / HR, Approach S60 | No
 T1    |  Fenix 3, 920XT, D2 Bravo | Yes
 T0  | 230, 235, 630, Vivoactive |No
 
