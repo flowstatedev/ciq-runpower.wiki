@@ -2,7 +2,7 @@
 
  Tier | Devices | Multisport
  ---- | ------- | -------
-T5 |     945, Fenix 5X / 5 Plus / 5S Plus / 5X Plus / 6X / 6 Plus / 6S Plus, MARQ, D2 Charlie/Delta, Descent MK1 | Yes
+T5 |     945, Fenix 5X / 5 Plus / 5S Plus / 5X Plus / 6X (all) / 6 Pro / 6S Pro, MARQ, D2 Charlie/Delta, Descent MK1 | Yes
 T4  |    245 Music, 645 Music | No 
 T3   |   735XT, 935, Fenix 5 / 5S / 6 / 6S | Yes
 T2    |  245, 645, Vivoactive 3 / 3M / HR / 4 / 4S, Approach S60, Legacy Watches | No
