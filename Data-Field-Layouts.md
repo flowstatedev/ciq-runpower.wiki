@@ -1,5 +1,5 @@
 The following multiple layouts are available for:  
-FR935, Vivoactive 3, Vivoactive 3 Music, FR645, FR645 Music, Fenix 5 / 5X / 5 Plus / 5S Plus / 5X Plus / 6S / 6S Plus, D2 Charlie/Delta, Descent MK1
+FR935, Vivoactive 3, Vivoactive 3 Music, FR645, FR645 Music, Fenix 5 / 5X / 5 Plus / 5S Plus / 5X Plus / 6S / 6S Pro, D2 Charlie/Delta, Descent MK1
 
 All other watches get a single layout that's similar to 6 field A.
 
