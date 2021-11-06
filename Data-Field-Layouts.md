@@ -5,7 +5,7 @@ The following multiple layouts are available for:
 - FR935, FR945, FR945 LTE
 - Fenix 5 / 5X / 5 Plus / 5S Plus / 5X Plus
 - Fenix 6S / 6S Pro
-- D2 Charlie/Delta, Descent MK1, Approach S60.
+- D2 Charlie/Delta, Descent MK1, Approach S60
 
 All other watches get a single layout that's similar to 6 field A.
 
