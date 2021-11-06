@@ -1,5 +1,11 @@
 The following multiple layouts are available for:  
-FR245, FR245 Music, FR935, Vivoactive 3, Vivoactive 3 Music, FR645, FR645 Music, Fenix 5 / 5X / 5 Plus / 5S Plus / 5X Plus / 6S / 6S Pro, D2 Charlie/Delta, Descent MK1, Approach S60.
+- Vivoactive 3, Vivoactive 3 Music 
+- FR245, FR245 Music
+- FR645, FR645 Music
+- FR935, FR945, FR945 LTE
+- Fenix 5 / 5X / 5 Plus / 5S Plus / 5X Plus
+- Fenix 6S / 6S Pro
+- D2 Charlie/Delta, Descent MK1, Approach S60.
 
 All other watches get a single layout that's similar to 6 field A.
 
